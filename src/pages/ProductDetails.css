@@ -1,0 +1,270 @@
+.product-details {
+  width: min(1180px, calc(100% - 32px));
+  margin: 32px auto 64px;
+  display: grid;
+  grid-template-columns: minmax(280px, 0.9fr) minmax(320px, 1.1fr);
+  gap: 40px;
+  color: #1f2937;
+}
+
+.product-details > a {
+  grid-column: 1 / -1;
+  width: fit-content;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.product-details > a:hover {
+  text-decoration: underline;
+}
+
+.product-image {
+  min-height: 460px;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+.product-image img {
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.product-info .category {
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.product-info h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.brand,
+.rating,
+.description,
+.stock p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.rating {
+  font-weight: 700;
+  color: #f59e0b;
+}
+
+.rating span {
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.description {
+  line-height: 1.7;
+}
+
+.price-section {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.price-section h2 {
+  margin: 0;
+  color: #111827;
+  font-size: 2rem;
+}
+
+.price-section del {
+  color: #9ca3af;
+  font-size: 1rem;
+}
+
+.discount {
+  color: #16a34a;
+  font-weight: 800;
+}
+
+.stock {
+  padding: 12px 14px;
+  border-left: 4px solid #22c55e;
+  background: #f0fdf4;
+  border-radius: 8px;
+}
+
+.stock strong {
+  color: #15803d;
+}
+
+.stock p {
+  margin-top: 4px;
+}
+
+.purchase-section {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.quantity-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.quantity-section label {
+  font-weight: 700;
+}
+
+.quantity-control {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.quantity-control button {
+  width: 42px;
+  height: 100%;
+  border: 0;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.quantity-control span {
+  min-width: 48px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.add-cart,
+.buy-now {
+  height: 44px;
+  padding: 0 20px;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-cart {
+  background: #ffffff;
+  color: #2563eb;
+}
+
+.buy-now {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.add-cart:hover {
+  background: #eff6ff;
+}
+
+.buy-now:hover {
+  background: #1d4ed8;
+}
+
+.product-key-features,
+.product-specifications,
+.product-customer-reviews {
+  grid-column: 1 / -1;
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.product-key-features h2,
+.product-specifications h2,
+.product-customer-reviews h2 {
+  margin-top: 0;
+}
+
+.product-key-features ul {
+  margin-bottom: 0;
+  padding-left: 22px;
+  line-height: 1.8;
+}
+
+.product-specifications p {
+  margin: 10px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.product-customer-reviews article {
+  padding: 14px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.product-customer-reviews article:last-child {
+  border-bottom: 0;
+}
+
+.product-customer-reviews article p {
+  margin: 5px 0;
+}
+
+.product-not-found {
+  width: min(700px, calc(100% - 32px));
+  margin: 64px auto;
+  text-align: center;
+}
+
+.product-not-found a {
+  color: #2563eb;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .product-details {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .product-image {
+    min-height: 320px;
+  }
+
+  .product-image img {
+    max-height: 300px;
+  }
+
+  .purchase-section {
+    align-items: stretch;
+  }
+
+  .quantity-section,
+  .add-cart,
+  .buy-now {
+    width: 100%;
+  }
+
+  .quantity-control {
+    justify-content: space-between;
+  }
+}
